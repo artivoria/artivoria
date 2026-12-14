@@ -5,12 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- SEO META TAGS -->
-<title>ARTIVORIA | Creative Studio - Graphic, Advertising & Web Design</title>
+<!-- ARTIVORIA SEO -->
+<title>ARTIVORIA | Official Creative Studio - Graphic Design & Advertising</title>
 
-<meta name="description" content="ARTIVORIA is an independent creative studio offering graphic design, advertising creatives, promotional posters, social media design and modern web design for brands.">
+<meta name="description" content="ARTIVORIA is an independent creative studio by Khushi Sahu, offering graphic design, advertising creatives, promotional posters, social media design and modern web design. Explore our creative portfolio.">
 
-<meta name="keywords" content="ARTIVORIA, creative studio, graphic design, advertising design, promotional poster design, social media design, web design, brand identity, creative agency">
+<meta name="keywords" content="ARTIVORIA, ARTIVORIA Creative Studio, ARTIVORIA Graphic Design, Khushi Sahu, Graphic Design Studio, Advertising Design, Promotional Poster Design, Social Media Design, Web Design">
 
 <meta name="author" content="ARTIVORIA">
 <meta name="robots" content="index, follow">
@@ -19,17 +19,48 @@
 
 <link rel="canonical" href="https://artivoria.github.io/artivoria/">
 
-<!-- OPEN GRAPH / SOCIAL SHARING -->
+<!-- OPEN GRAPH -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="ARTIVORIA | Creative Studio">
-<meta property="og:description" content="Explore ARTIVORIA's creative work in graphic design, advertising, promotional posters, social media and web design.">
+<meta property="og:title" content="ARTIVORIA | Official Creative Studio">
+<meta property="og:description" content="Discover ARTIVORIA, an independent creative studio for graphic design, advertising, promotional posters and digital creativity.">
 <meta property="og:url" content="https://artivoria.github.io/artivoria/">
 <meta property="og:site_name" content="ARTIVORIA">
 
-<!-- TWITTER / X SHARING -->
+<!-- TWITTER -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="ARTIVORIA | Creative Studio">
-<meta name="twitter:description" content="Creative design solutions, advertising visuals, social media designs and modern web experiences by ARTIVORIA.">
+<meta name="twitter:description" content="Graphic design, advertising and creative digital experiences by ARTIVORIA.">
+
+<!-- ARTIVORIA STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://artivoria.github.io/artivoria/#organization",
+      "name": "ARTIVORIA",
+      "alternateName": "ARTIVORIA Creative Studio",
+      "url": "https://artivoria.github.io/artivoria/",
+      "description": "ARTIVORIA is an independent creative studio offering graphic design, advertising creatives, promotional posters, social media design and modern web design.",
+      "founder": {
+        "@type": "Person",
+        "name": "Khushi Sahu"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://artivoria.github.io/artivoria/#website",
+      "name": "ARTIVORIA",
+      "alternateName": "ARTIVORIA Creative Studio",
+      "url": "https://artivoria.github.io/artivoria/",
+      "publisher": {
+        "@id": "https://artivoria.github.io/artivoria/#organization"
+      }
+    }
+  ]
+}
+</script>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
@@ -110,7 +141,7 @@ section{padding:100px 8%}
 .process-card h3{margin:20px 0 15px;font-size:22px}
 .process-card p{color:var(--muted);line-height:1.7;font-size:14px}
 
-/* CONTACT DESIGN */
+/* CONTACT */
 .contact{
 background:#EAE5DC;
 color:var(--dark);
@@ -317,7 +348,7 @@ footer{padding:25px 6%}
 <div class="category-grid">
 
 <div class="category-card" onclick="openCategory('advertising')">
-<div class="category-cover"><img src="20261120_145852.png" alt="Advertising Design"></div>
+<div class="category-cover"><img src="20261120_145852.png" alt="ARTIVORIA advertising design"></div>
 <div class="category-info"><h3>Advertising Design</h3><p>Product advertising, promotional creatives and visual campaigns.</p><span class="view-label">EXPLORE DESIGNS ↗</span></div>
 </div>
 
@@ -453,6 +484,7 @@ menuBtn.addEventListener("click",()=>{
 navLinks.classList.toggle("active");
 });
 
+/* MOBILE MENU */
 navLinks.querySelectorAll("a").forEach(link=>{
 link.addEventListener("click",()=>navLinks.classList.remove("active"));
 });
@@ -564,5 +596,6 @@ document.getElementById("mainFooter").style.display="flex";
 window.scrollTo(0,document.getElementById("portfolio").offsetTop);
 }
 </script>
+
 </body>
 </html>
